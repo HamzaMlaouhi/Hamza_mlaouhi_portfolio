@@ -3,7 +3,7 @@ export const SITE = {
   title: "Senior Mobile Engineer",
   location: "Essen, North Rhine-Westphalia, Germany",
   email: "hamza0mlaouhi@gmail.com",
-  phone: "+216 24 878 978",
+  phone: "+49 152 31718780",
   linkedin: "https://www.linkedin.com/in/hamza-mlaouhi-37b2a01b5/",
   github: "https://github.com/hamza0mlaouhi",
   cvUrl: "/cv.pdf",
